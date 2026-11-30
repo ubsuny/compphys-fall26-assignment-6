@@ -12,7 +12,7 @@ header-includes:
 - PHY410: Do problems 1a–d.
 - PHY505: Do all parts, including the PHY505-only part 1e.
 
-Accept the assignment from github classroom: LINK. This will create a new repository for you on github, titled something like `compphys-assignment6-username`.
+Accept the assignment from github classroom: <https://classroom50.org/ubsuny/compphys-fall26/assignments/assignment-6/accept>. This will create a new repository for you on github, titled something like `compphys-assignment6-username`.
 You should submit your code through github classroom, and your writeup through UBLearns. If you prefer, you can do your writeup "in-line" in your notebooks (using Markdown cells), convert the notebook to HTML/PDF/etc., and upload the converted notebooks.
 
 
